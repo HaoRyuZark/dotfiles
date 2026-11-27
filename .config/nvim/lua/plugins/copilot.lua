@@ -27,10 +27,10 @@ return {
 			},
 			filetypes = {
 				markdown = true,
+				tex = true,
+				text = true,
 				gitcommit = true,
-				yaml = true,
-				help = false,
-				["."] = false,
+				["*"] = false,
 			},
 		},
 		keys = {
